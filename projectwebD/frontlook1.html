@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vartika's Portfolio | Frontend Developer</title>
+    <meta name="description" content="Welcome to Vartika's portfolio. A showcase of projects, skills, and contact details.">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+      integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: linear-gradient(to right, cornflowerblue, lightblue);
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        font-size: 50px;
+        color: royalblue;
+        font-weight: bolder;
+        text-decoration: underline;
+        margin-bottom: 20px;
+      }
+      .project-intro {
+        text-align: center;
+        color: lavender;
+        font-size: 24px;
+        margin-bottom: 40px;
+      }
+      .header_items {
+        display: flex;
+        justify-content: flex-end;
+        padding: 20px;
+      }
+      .header_items a {
+        text-decoration: none;
+        color: lavender;
+        font-size: 30px;
+        font-weight: bold;
+        margin-left: 20px;
+        font-family: "Dancing Script", cursive;
+        position: relative;
+      }
+      .header_items a:hover {
+        color: floralwhite;
+        text-shadow: 2px 2px 5px;
+      }
+      .header_items a:hover::after {
+        content: '';
+        display: block;
+        width: 100%;
+        height: 2px;
+        background: floralwhite;
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        transition: width 0.3s;
+      }
+      .container-fluid {
+        min-height: 700px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+      .vs-text {
+        width: 250px;
+        height: 250px;
+        border: 5px solid lavender;
+        border-radius: 50%;
+        font-size: 140px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .font {
+        font-family: "Dancing Script", cursive;
+        font-weight: bold;
+        color: lavender;
+        font-size: 140px; /* Match the VS text */
+      }
+      .animate__zoomIn {
+        animation: animate__zoomIn 5s ease 1;
+      }
+      @keyframes animate__zoomIn {
+        0% {
+          transform: scale(1, 1);
+        }
+        50% {
+          transform: scale(2.5, 2.5);
+        }
+        100% {
+          transform: scale(1, 1);
+        }
+      }
+      @media screen and (max-width: 750px) {
+        .header_items a {
+          font-size: 20px;
+        }
+        .vs-text {
+          width: 150px;
+          height: 150px;
+        }
+        .font {
+          font-size: 80px; /* Responsive font size */
+        }
+      }
+    </style>
+</head>
+<body>
+    <div class="header_items">
+        <a href="about.html" target="_blank">About</a>
+        <a href="Vartika Resume.pdf" target="_blank">Resume</a>
+        <a href="project1.html" target="_blank">Projects</a>
+        <a href="contact.html" target="_blank">Contact</a>
+    </div>
+
+    <div class="container-fluid">
+      <div class="animate__animated animate__zoomIn vs-text">
+        <div class="font">VS</div>
+      </div>
+    </div>
+
+    <div class="project-intro">
+      <p>Welcome to my portfolio! I am a passionate software developer, innovator, and creator.</p>
+    </div>
+</body>
+</html>

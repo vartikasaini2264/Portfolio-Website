@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Vartika's Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: rgb(202, 236, 247);
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        font-size: 50px;
+        color: royalblue;
+        font-weight: bolder;
+        text-decoration: underline;
+        margin-bottom: 40px;
+      }
+      .project-grid {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        flex-wrap: wrap;
+      }
+      .project-item {
+        text-align: center;
+        width: 250px;
+      }
+      .fa-folder {
+        font-size: 100px;
+        color: darkorchid;
+        transition: color 0.3s, transform 0.3s;
+      }
+      .fa-folder:hover {
+        color: dodgerblue;
+        transform: scale(1.1);
+      }
+      .project-title {
+        font-weight: bold;
+        margin-top: 10px;
+        font-size: 20px;
+      }
+      .project-description {
+        color: #555;
+        font-size: 16px;
+        margin-top: 5px;
+      }
+      .project-title a {
+        color: darkorchid;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .project-title a:hover {
+        color: dodgerblue;
+      }
+      footer {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Projects</h1>
+
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <div class="project-item">
+          <a href="Student feedback system.pdf">
+            <i class="fa-solid fa-folder"></i>
+          </a>
+          <p class="project-title">
+            <a href="Student feedback system.pdf">Student Feedback System</a>
+          </p>
+          <p class="project-description">
+            A system for collecting and analyzing student feedback for
+            educational institutions.
+          </p>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-item">
+          <a href="#">
+            <i class="fa-solid fa-folder"></i>
+          </a>
+          <p class="project-title">
+            <a href="#">Portfolio Website</a>
+          </p>
+          <p class="project-description">
+            A fully responsive personal portfolio website showcasing skills and
+            projects.
+          </p>
+        </div>
+
+        <!-- project 3 -->
+        <div class="project-item">
+          <a href="SIH_2024_1ST.pdf">
+            <i class="fa-solid fa-folder"></i>
+          </a>
+          <p class="project-title">
+            <a href="#">Sakhi Suraksha</a>
+          </p>
+          <p class="project-description">
+            It is an idea we proposed for the Smart India Hackathon,Sakhi
+            Suraksha is a women's safety app designed to work offline, offering
+            features like emergency alerts, location sharing, and SOS signals to
+            ensure quick assistance in critical situations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2024 Vartika's Portfolio</p>
+    </footer>
+  </body>
+</html>
